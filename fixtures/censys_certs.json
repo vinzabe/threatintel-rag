@@ -1,0 +1,36 @@
+[
+  {
+    "id": "censys-cert-aabb01",
+    "fingerprint_sha256": "aabb01e8c4a9d7f2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6",
+    "subject_cn": "*.acme.invalid",
+    "issuer_cn": "Let's Encrypt R3",
+    "san": ["*.acme.invalid", "mail.acme.invalid"],
+    "not_before": "2025-01-15",
+    "not_after": "2025-04-15",
+    "self_signed": false,
+    "wildcard": true
+  },
+  {
+    "id": "censys-cert-aabb02",
+    "fingerprint_sha256": "aabb02f0e1d2c3b4a5968778695a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d9e8f7",
+    "subject_cn": "internal-vpn.corp.invalid",
+    "issuer_cn": "internal-vpn.corp.invalid",
+    "san": ["internal-vpn.corp.invalid"],
+    "not_before": "2024-12-01",
+    "not_after": "2034-12-01",
+    "self_signed": true,
+    "wildcard": false
+  },
+  {
+    "id": "censys-cert-aabb03",
+    "fingerprint_sha256": "aabb031234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+    "subject_cn": "phishing-paypa1.invalid",
+    "issuer_cn": "Let's Encrypt R3",
+    "san": ["phishing-paypa1.invalid", "login-paypa1.invalid"],
+    "not_before": "2025-09-01",
+    "not_after": "2025-12-01",
+    "self_signed": false,
+    "wildcard": false,
+    "lookalike_target": "paypal.com"
+  }
+]

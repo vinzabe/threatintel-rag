@@ -1,0 +1,57 @@
+[
+  {
+    "id": "shodan-203.0.113.10",
+    "ip": "203.0.113.10",
+    "hostnames": ["edge-router.example.org"],
+    "country": "US",
+    "org": "Example Telco",
+    "ports": [22, 443, 8080],
+    "vulns": ["CVE-2018-13379"],
+    "banner": "Fortinet SSL VPN portal v6.0",
+    "asn": "AS64500"
+  },
+  {
+    "id": "shodan-198.51.100.7",
+    "ip": "198.51.100.7",
+    "hostnames": ["mail.acme.invalid"],
+    "country": "DE",
+    "org": "Acme Mail Hosting",
+    "ports": [25, 587, 993],
+    "vulns": ["CVE-2014-0160"],
+    "banner": "Postfix smtpd; OpenSSL 1.0.1f",
+    "asn": "AS64501"
+  },
+  {
+    "id": "shodan-192.0.2.42",
+    "ip": "192.0.2.42",
+    "hostnames": ["smb-server.lab.local"],
+    "country": "BR",
+    "org": "ResearchNet",
+    "ports": [445, 139],
+    "vulns": ["CVE-2017-0144"],
+    "banner": "SMBv1 server (signing not required)",
+    "asn": "AS64502"
+  },
+  {
+    "id": "shodan-203.0.113.99",
+    "ip": "203.0.113.99",
+    "hostnames": ["legacy-rdp.corp.invalid"],
+    "country": "JP",
+    "org": "Legacy Hosting",
+    "ports": [3389],
+    "vulns": ["CVE-2019-0708"],
+    "banner": "Microsoft Terminal Services",
+    "asn": "AS64503"
+  },
+  {
+    "id": "shodan-198.51.100.222",
+    "ip": "198.51.100.222",
+    "hostnames": ["app01.dev.invalid"],
+    "country": "FR",
+    "org": "DevOps Cloud",
+    "ports": [80, 443, 8009],
+    "vulns": ["CVE-2022-22965"],
+    "banner": "Apache Tomcat / Spring Boot 2.5",
+    "asn": "AS64504"
+  }
+]
