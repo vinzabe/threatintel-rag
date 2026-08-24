@@ -1,0 +1,5 @@
+[
+  {"id":"APT-A-2026","text":"The Volt group uses HTTPS beaconing to 203.0.113.10 on port 8443. Command and control traffic mimics CDN requests.","published":"2026-06-01","source":"internal"},
+  {"id":"APT-A-2019","text":"Legacy Volt infrastructure used IRC command and control on 198.51.100.5. This infrastructure was sinkholed.","published":"2019-03-15","source":"internal"},
+  {"id":"RANSOM-X","text":"BlackCat ransomware encrypts with ChaCha20 and appends a random extension. It disables volume shadow copies via vssadmin.","published":"2026-05-20","source":"vendor"}
+]
